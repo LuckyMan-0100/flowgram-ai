@@ -22,10 +22,6 @@ jobs:
           NODE_AUTH_TOKEN: ${{ secrets.NPM_PUBLISH_TOKEN }}
         run: |
           npm whoami
-      - name: Config Git User
-        run: |
-          git config --local user.name "chenjiawei.inizio"
-          git config --local user.email "chenjiawei.inizio@bytedance.com"
       - name: Get latest npm version
         id: get_version
         run: |
@@ -60,4 +56,4 @@ jobs:
       - name: Publish
         env:
           NODE_AUTH_TOKEN: ${{ secrets.NPM_PUBLISH_TOKEN }}
-        run: node common/scripts/install-run-rush.js publish --include-all -p --tag latest
+        run: node common/scripts/install-run-rush.js publish --version-policy publishPolicy -p --tag latest
