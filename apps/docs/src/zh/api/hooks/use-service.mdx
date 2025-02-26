@@ -24,10 +24,13 @@ const playground3 = useClientContext().get<Playground>(Playground)
 /**
  *  inversify: https://github.com/inversify/InversifyJS
  */
-import { injectable } from 'inversify'
+import { injectable, inject } from 'inversify'
+import { FlowDocument } from '@flowgram.ai/fixed-layout-editor'
 
 @injectable()
 class MyService {
+  // 依赖注入单例模块
+  @inject(FlowDocument) flowDocument: FlowDocument
   // ...
 }
 
