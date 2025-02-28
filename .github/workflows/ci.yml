@@ -2,8 +2,6 @@ name: CI
 on:
   push:
     branches: [ "main" ]
-  pull_request:
-    branches: [ "main" ]
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -13,8 +11,8 @@ jobs:
           fetch-depth: 1
       - name: Config Git User
         run: |
-          git config --local user.name "chenjiawei.inizio"
-          git config --local user.email "chenjiawei.inizio@bytedance.com"
+          git config --local user.name "dragooncjw"
+          git config --local user.email "289056872@qq.com"
       - name: For Debug
         run: |
           echo "Listing files in the root directory:"
