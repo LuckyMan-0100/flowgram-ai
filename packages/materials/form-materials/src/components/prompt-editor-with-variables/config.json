@@ -1,7 +1,8 @@
 {
-  "name": "prompt-editor",
+  "name": "prompt-editor-with-variables",
   "depMaterials": [
-    "variable-selector"
+    "variable-selector",
+    "prompt-editor"
   ],
   "depPackages": [
     "@coze-editor/editor@0.1.0-alpha.8d7a30",
