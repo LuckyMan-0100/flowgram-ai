@@ -12,8 +12,8 @@ export const branchSchema: WorkflowSchema = {
       type: 'start',
       meta: {
         position: {
-          x: 0,
-          y: 0,
+          x: 180,
+          y: 368.3,
         },
       },
       data: {
@@ -50,8 +50,8 @@ export const branchSchema: WorkflowSchema = {
       type: 'end',
       meta: {
         position: {
-          x: 1500,
-          y: 0,
+          x: 1560,
+          y: 368.3,
         },
       },
       data: {
@@ -84,8 +84,8 @@ export const branchSchema: WorkflowSchema = {
       type: 'condition',
       meta: {
         position: {
-          x: 500,
-          y: 0,
+          x: 640,
+          y: 304.8,
         },
       },
       data: {
@@ -127,8 +127,8 @@ export const branchSchema: WorkflowSchema = {
       type: 'llm',
       meta: {
         position: {
-          x: 1000,
-          y: -500,
+          x: 1100,
+          y: 0,
         },
       },
       data: {
@@ -204,8 +204,8 @@ export const branchSchema: WorkflowSchema = {
       type: 'llm',
       meta: {
         position: {
-          x: 1000,
-          y: 500,
+          x: 1100,
+          y: 459.8,
         },
       },
       data: {
