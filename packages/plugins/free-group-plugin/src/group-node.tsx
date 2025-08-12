@@ -4,7 +4,7 @@
  */
 
 import { PositionSchema } from '@flowgram.ai/utils';
-import { WorkflowNodeEntity } from '@flowgram.ai/free-layout-core';
+import { nanoid, WorkflowNodeEntity } from '@flowgram.ai/free-layout-core';
 import { FlowNodeRegistry, FlowNodeBaseType, FlowNodeTransformData } from '@flowgram.ai/document';
 
 export const GroupNodeRegistry: FlowNodeRegistry = {
@@ -35,5 +35,18 @@ export const GroupNodeRegistry: FlowNodeRegistry = {
   },
   formMeta: {
     render: () => <></>,
+  },
+  onAdd() {
+    return {
+      type: FlowNodeBaseType.GROUP,
+      id: `group_${nanoid(5)}`,
+      meta: {
+        position: {
+          x: 0,
+          y: 0,
+        },
+      },
+      data: {},
+    };
   },
 };
